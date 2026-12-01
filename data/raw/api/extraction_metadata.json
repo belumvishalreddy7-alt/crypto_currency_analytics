@@ -1,0 +1,100 @@
+{
+ "source_name": "CoinGecko",
+ "base_url": "https://api.coingecko.com/api/v3",
+ "vs_currency": "usd",
+ "extraction_timestamp": "2026-12-01T17:12:37Z",
+ "coin_ids": [
+  "bitcoin",
+  "ethereum",
+  "tether",
+  "binancecoin",
+  "ripple",
+  "solana",
+  "dogecoin",
+  "cardano",
+  "tron",
+  "avalanche-2"
+ ],
+ "endpoints": [
+  {
+   "endpoint": "/ping",
+   "status": "success",
+   "records": 0,
+   "file": null
+  },
+  {
+   "endpoint": "/coins/markets",
+   "status": "success",
+   "records": 10,
+   "file": "market_data.json"
+  },
+  {
+   "endpoint": "/coins/bitcoin/market_chart",
+   "status": "success",
+   "records": 31,
+   "file": "historical_data_bitcoin.json"
+  },
+  {
+   "endpoint": "/coins/ethereum/market_chart",
+   "status": "success",
+   "records": 31,
+   "file": "historical_data_ethereum.json"
+  },
+  {
+   "endpoint": "/coins/tether/market_chart",
+   "status": "success",
+   "records": 31,
+   "file": "historical_data_tether.json"
+  },
+  {
+   "endpoint": "/coins/binancecoin/market_chart",
+   "status": "success",
+   "records": 31,
+   "file": "historical_data_binancecoin.json"
+  },
+  {
+   "endpoint": "/coins/ripple/market_chart",
+   "status": "success",
+   "records": 31,
+   "file": "historical_data_ripple.json"
+  },
+  {
+   "endpoint": "/coins/solana/market_chart",
+   "status": "success",
+   "records": 31,
+   "file": "historical_data_solana.json"
+  },
+  {
+   "endpoint": "/coins/dogecoin/market_chart",
+   "status": "success",
+   "records": 31,
+   "file": "historical_data_dogecoin.json"
+  },
+  {
+   "endpoint": "/coins/cardano/market_chart",
+   "status": "success",
+   "records": 31,
+   "file": "historical_data_cardano.json"
+  },
+  {
+   "endpoint": "/coins/tron/market_chart",
+   "status": "success",
+   "records": 31,
+   "file": "historical_data_tron.json"
+  },
+  {
+   "endpoint": "/coins/avalanche-2/market_chart",
+   "status": "success",
+   "records": 31,
+   "file": "historical_data_avalanche-2.json"
+  },
+  {
+   "endpoint": "/coins/{id}",
+   "status": "success",
+   "records": 10,
+   "file": "coin_metadata.json"
+  }
+ ],
+ "status": "success",
+ "errors": []
+}

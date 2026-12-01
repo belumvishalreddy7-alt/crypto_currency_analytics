@@ -1,0 +1,22 @@
+# ---------------------------------------------------------------------
+# Cryptocurrencies to track - one CoinGecko coin ID per line.
+#
+# Find the ID at the end of a coin's CoinGecko URL, e.g.
+#   https://www.coingecko.com/en/coins/bitcoin  ->  bitcoin
+# or list every supported coin:
+#   https://api.coingecko.com/api/v3/coins/list
+#
+# Lines starting with # are comments and are ignored.
+# Blank lines are ignored. Duplicate IDs are removed automatically.
+# Add or remove coins here - no Python code needs to change.
+# ---------------------------------------------------------------------
+bitcoin
+ethereum
+tether
+binancecoin
+ripple
+solana
+dogecoin
+cardano
+tron
+avalanche-2

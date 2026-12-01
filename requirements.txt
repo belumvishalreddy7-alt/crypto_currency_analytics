@@ -1,0 +1,14 @@
+# Core dependencies for the cryptocurrency ETL pipeline.
+#
+# Minimum versions are given rather than exact pins so that pip can
+# resolve a working set on Windows, macOS or Linux. The versions shown
+# in the comments are the ones this project was developed and tested with.
+
+requests>=2.31          # HTTP client for the CoinGecko API  (tested: 2.32.5)
+pandas>=2.0             # cleaning, validation and metrics     (tested: 2.3.3)
+numpy>=1.26             # numeric support for pandas          (tested: 2.3.4)
+SQLAlchemy>=2.0         # database engine and portable upserts (tested: 2.1.9)
+psycopg2-binary>=2.9    # PostgreSQL driver                   (tested: 2.9.13)
+matplotlib>=3.7         # static charts                       (tested: 3.10.7)
+python-dotenv>=1.0      # loads .env                          (tested: 1.2.4)
+pytest>=7.4             # automated tests                     (tested: 9.2.0)

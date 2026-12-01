@@ -1,0 +1,21 @@
+# Secrets - never commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+.venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated outputs (regenerate by running the pipeline)
+outputs/charts/*.png
+outputs/reports/*.txt
+data/processed/*.csv

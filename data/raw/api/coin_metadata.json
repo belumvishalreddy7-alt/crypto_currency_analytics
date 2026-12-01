@@ -1,0 +1,218 @@
+{
+ "bitcoin": {
+  "id": "bitcoin",
+  "symbol": "btc",
+  "name": "Bitcoin",
+  "categories": [
+   "Smart Contract Platform",
+   "Layer 1 (L1)",
+   "FTX Holdings",
+   "Proof of Work (PoW)",
+   "Bitcoin Ecosystem",
+   "GMCI 30 Index",
+   "GMCI Index",
+   "Coinbase 50 Index"
+  ],
+  "genesis_date": "2009-01-03",
+  "source": "coingecko:/coins/{id}"
+ },
+ "ethereum": {
+  "id": "ethereum",
+  "symbol": "eth",
+  "name": "Ethereum",
+  "categories": [
+   "Smart Contract Platform",
+   "Layer 1 (L1)",
+   "Ethereum Ecosystem",
+   "FTX Holdings",
+   "Multicoin Capital Portfolio",
+   "Proof of Stake (PoS)",
+   "Alameda Research Portfolio",
+   "Andreessen Horowitz (a16z) Portfolio",
+   "GMCI Layer 1 Index",
+   "GMCI 30 Index",
+   "Delphi Ventures Portfolio",
+   "Galaxy Digital Portfolio",
+   "GMCI Index",
+   "World Liberty Financial Portfolio",
+   "Coinbase 50 Index"
+  ],
+  "genesis_date": "2015-07-30",
+  "source": "coingecko:/coins/{id}"
+ },
+ "tether": {
+  "id": "tether",
+  "symbol": "usdt",
+  "name": "Tether",
+  "categories": [
+   "Stablecoins",
+   "USD Stablecoin",
+   "Solana Ecosystem",
+   "Avalanche Ecosystem",
+   "Near Protocol Ecosystem",
+   "Celo Ecosystem",
+   "Ethereum Ecosystem",
+   "Tezos Ecosystem",
+   "Kaia Ecosystem",
+   "Aptos Ecosystem",
+   "FTX Holdings",
+   "TON Ecosystem",
+   "Tron Ecosystem",
+   "Kava Ecosystem",
+   "Fiat-backed Stablecoin",
+   "World Liberty Financial Portfolio",
+   "Tether Ecosystem"
+  ],
+  "genesis_date": null,
+  "source": "coingecko:/coins/{id}"
+ },
+ "binancecoin": {
+  "id": "binancecoin",
+  "symbol": "bnb",
+  "name": "BNB",
+  "categories": [
+   "Smart Contract Platform",
+   "Exchange-based Tokens",
+   "BNB Chain Ecosystem",
+   "Centralized Exchange (CEX) Token",
+   "Layer 1 (L1)",
+   "Ethereum Ecosystem",
+   "Alleged SEC Securities",
+   "FTX Holdings",
+   "Proof of Stake (PoS)",
+   "GMCI Layer 1 Index",
+   "GMCI 30 Index",
+   "GMCI Index",
+   "Made in China"
+  ],
+  "genesis_date": "2017-07-08",
+  "source": "coingecko:/coins/{id}"
+ },
+ "ripple": {
+  "id": "ripple",
+  "symbol": "xrp",
+  "name": "XRP",
+  "categories": [
+   "Smart Contract Platform",
+   "Layer 1 (L1)",
+   "FTX Holdings",
+   "Pantera Capital Portfolio",
+   "Andreessen Horowitz (a16z) Portfolio",
+   "XRP Ledger Ecosystem",
+   "GMCI 30 Index",
+   "Blockchain Capital Portfolio",
+   "GMCI Index",
+   "Made in USA",
+   "Coinbase 50 Index"
+  ],
+  "genesis_date": null,
+  "source": "coingecko:/coins/{id}"
+ },
+ "solana": {
+  "id": "solana",
+  "symbol": "sol",
+  "name": "Solana",
+  "categories": [
+   "Smart Contract Platform",
+   "Solana Ecosystem",
+   "Layer 1 (L1)",
+   "FTX Holdings",
+   "Multicoin Capital Portfolio",
+   "Proof of Stake (PoS)",
+   "Alameda Research Portfolio",
+   "Andreessen Horowitz (a16z) Portfolio",
+   "GMCI Layer 1 Index",
+   "GMCI 30 Index",
+   "Delphi Ventures Portfolio",
+   "GMCI Index",
+   "Polychain Capital Portfolio",
+   "Made in USA",
+   "Coinbase 50 Index",
+   "CoinList Launchpad"
+  ],
+  "genesis_date": null,
+  "source": "coingecko:/coins/{id}"
+ },
+ "dogecoin": {
+  "id": "dogecoin",
+  "symbol": "doge",
+  "name": "Dogecoin",
+  "categories": [
+   "Smart Contract Platform",
+   "Meme",
+   "Dog-Themed",
+   "Elon Musk-Inspired",
+   "Proof of Work (PoW)",
+   "GMCI Meme Index",
+   "GMCI 30 Index",
+   "GMCI Index",
+   "Coinbase 50 Index",
+   "4chan-Themed"
+  ],
+  "genesis_date": "2013-12-08",
+  "source": "coingecko:/coins/{id}"
+ },
+ "cardano": {
+  "id": "cardano",
+  "symbol": "ada",
+  "name": "Cardano",
+  "categories": [
+   "Smart Contract Platform",
+   "Layer 1 (L1)",
+   "Cardano Ecosystem",
+   "Proof of Stake (PoS)",
+   "GMCI Layer 1 Index",
+   "GMCI 30 Index",
+   "GMCI Index",
+   "Made in USA",
+   "Coinbase 50 Index"
+  ],
+  "genesis_date": null,
+  "source": "coingecko:/coins/{id}"
+ },
+ "tron": {
+  "id": "tron",
+  "symbol": "trx",
+  "name": "TRON",
+  "categories": [
+   "Smart Contract Platform",
+   "Layer 1 (L1)",
+   "Alleged SEC Securities",
+   "FTX Holdings",
+   "DWF Labs Portfolio",
+   "Tron Ecosystem",
+   "Proof of Stake (PoS)",
+   "GMCI Layer 1 Index",
+   "GMCI 30 Index",
+   "GMCI Index",
+   "World Liberty Financial Portfolio",
+   "Made in China"
+  ],
+  "genesis_date": "2017-08-28",
+  "source": "coingecko:/coins/{id}"
+ },
+ "avalanche-2": {
+  "id": "avalanche-2",
+  "symbol": "avax",
+  "name": "Avalanche",
+  "categories": [
+   "Smart Contract Platform",
+   "Layer 1 (L1)",
+   "Avalanche Ecosystem",
+   "Proof of Stake (PoS)",
+   "DragonFly Capital Portfolio",
+   "DeFiance Capital Portfolio",
+   "Andreessen Horowitz (a16z) Portfolio",
+   "GMCI Layer 1 Index",
+   "GMCI 30 Index",
+   "Galaxy Digital Portfolio",
+   "GMCI Index",
+   "Polychain Capital Portfolio",
+   "World Liberty Financial Portfolio",
+   "Made in USA",
+   "Coinbase 50 Index"
+  ],
+  "genesis_date": null,
+  "source": "coingecko:/coins/{id}"
+ }
+}
